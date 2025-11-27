@@ -1,0 +1,16 @@
+.{
+    .name = .ogg,
+    .version = "0.0.0",
+    .fingerprint = 0x45a05c94583969bb, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .ogg = .{
+            .url = "git+https://github.com/xiph/ogg.git#0288fadac3ac62d453409dfc83e9c4ab617d2472",
+            .hash = "N-V-__8AAFI3CwD-IX0m3juMSOKGkvbkrbT2TnuIjIvFM6XJ",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+    },
+}
